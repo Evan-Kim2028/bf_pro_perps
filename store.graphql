@@ -1,0 +1,7 @@
+type PerpetualMarketMetadata @entity {
+    id: ID!
+    symbol: String! @index
+    imr: BigInt!
+    mmr: BigInt!
+    sequence_number: BigInt!
+}

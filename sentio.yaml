@@ -1,0 +1,5 @@
+project: bf_pro_perps
+contracts:
+  - chain: sui_mainnet
+    address: "0xe74481697f432ddee8dd6f9bd13b9d0297a5b63d55f3db25c4d3b5d34dad85b7"
+    name: bf_pro_perp

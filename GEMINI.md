@@ -1,0 +1,1 @@
+You are going to build a sentio processor from all of the types/bf_pro_perp.ts TYPE_QNAME variables. Need to properly extract the objects fields and the event types structures, add them to sentio processor tables, and then  write processor log tables so that sentio can use `yarn sentio build` and then `yarn sentio upload` to upload to the cloud database. 
